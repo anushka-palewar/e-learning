@@ -1,0 +1,27 @@
+.search-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+  max-width: 600px;
+}
+.search-bar input { flex: 1; }
+.cat-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 16px;
+}
+.cat-tab {
+  padding: 8px 18px;
+  border-radius: 99px;
+  background: transparent;
+  border: 1.5px solid var(--border);
+  color: var(--text-muted);
+  font-size: 13px;
+  font-weight: 500;
+  transition: all var(--transition);
+}
+.cat-tab:hover { border-color: var(--accent); color: var(--accent); }
+.cat-tab.active { background: var(--accent); border-color: var(--accent); color: #fff; }

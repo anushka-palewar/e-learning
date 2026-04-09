@@ -1,0 +1,13 @@
+.inst-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:32px; }
+.inst-header h1 { font-size:28px; margin-bottom:4px; }
+.inst-form { padding:28px; margin-bottom:32px; }
+.course-form { display:flex; flex-direction:column; gap:16px; }
+.form-row { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.inst-stats { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-bottom:32px; }
+.inst-courses { display:flex; flex-direction:column; gap:12px; }
+.inst-course-row { display:flex; align-items:center; gap:16px; padding:16px; }
+.inst-thumb { width:100px; height:64px; object-fit:cover; border-radius:8px; flex-shrink:0; }
+.inst-course-info { flex:1; min-width:0; }
+.inst-course-info h3 { font-size:15px; }
+.inst-actions { display:flex; gap:8px; flex-shrink:0; flex-wrap:wrap; }
+@media(max-width:768px){.form-row{grid-template-columns:1fr;}.inst-stats{grid-template-columns:1fr 1fr;}.inst-course-row{flex-wrap:wrap;}.inst-thumb{width:80px;height:50px;}}

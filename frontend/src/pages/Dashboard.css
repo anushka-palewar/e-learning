@@ -1,0 +1,63 @@
+.dash-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+.dash-header h1 { font-size: 28px; margin-bottom: 4px; }
+.dash-avatar { width: 56px; height: 56px; border-radius: 50%; border: 2px solid var(--accent); }
+.ws-banner {
+  background: rgba(6,214,160,0.1);
+  border: 1px solid var(--accent2);
+  color: var(--accent2);
+  padding: 10px 16px;
+  border-radius: var(--radius);
+  font-size: 13px;
+  margin-bottom: 24px;
+}
+.dash-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 48px;
+}
+.stat-card {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+.stat-icon { font-size: 24px; }
+.stat-value { font-family: var(--font-head); font-size: 28px; font-weight: 800; }
+.stat-label { font-size: 12px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em; }
+.dash-section { margin-bottom: 48px; }
+.dash-section h2 { font-size: 22px; }
+.enrollment-list { display: flex; flex-direction: column; gap: 12px; }
+.enrollment-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+}
+.enr-thumb { width: 100px; height: 60px; object-fit: cover; border-radius: 8px; flex-shrink: 0; }
+.enr-info { flex: 1; min-width: 0; }
+.enr-info h3 { font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.enr-progress { display: flex; align-items: center; gap: 10px; margin-top: 8px; }
+.enr-pct { font-size: 13px; font-weight: 600; color: var(--accent); white-space: nowrap; }
+.empty-state { text-align: center; padding: 48px; color: var(--text-muted); font-size: 16px; }
+.empty-state span { display: block; font-size: 48px; margin-bottom: 12px; }
+.attempts-grid { display: grid; grid-template-columns: repeat(6,1fr); gap: 12px; }
+.attempt-card { padding: 14px; }
+.attempt-card.passed { border-color: rgba(6,214,160,0.3); }
+.attempt-card.failed { border-color: rgba(255,71,87,0.3); }
+.attempt-score { font-family: var(--font-head); font-size: 22px; font-weight: 800; }
+.rec-card { text-decoration: none; color: var(--text); }
+.rec-thumb { width: 100%; aspect-ratio: 16/9; object-fit: cover; }
+.rec-body { padding: 14px; display: flex; flex-direction: column; gap: 4px; }
+.rec-body h4 { font-size: 14px; }
+.activity-list { display: flex; flex-direction: column; gap: 10px; }
+.activity-row { display: flex; align-items: center; gap: 12px; }
+.activity-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex-shrink: 0; }
+@media (max-width: 1024px) { .dash-stats { grid-template-columns: repeat(2,1fr); } .attempts-grid { grid-template-columns: repeat(3,1fr); } }
+@media (max-width: 600px) { .dash-stats { grid-template-columns: 1fr 1fr; } .enrollment-row { flex-wrap: wrap; } .enr-thumb { width: 80px; height: 50px; } }

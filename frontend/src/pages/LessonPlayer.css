@@ -1,0 +1,73 @@
+.lesson-player {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  min-height: calc(100vh - 64px);
+  background: var(--bg);
+}
+.lp-main { display: flex; flex-direction: column; }
+.video-container {
+  background: #000;
+  aspect-ratio: 16/9;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.video-el { width: 100%; height: 100%; }
+.lp-lesson-info { padding: 24px 32px; }
+.lp-lesson-info h2 { font-size: 22px; margin-bottom: 6px; }
+.lp-nav {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+  justify-content: space-between;
+  align-items: center;
+}
+.lp-sidebar {
+  border-left: 1px solid var(--border);
+  background: var(--bg-card);
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  overflow-y: auto;
+  max-height: calc(100vh - 64px);
+  position: sticky;
+  top: 64px;
+}
+.lp-progress-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+.lp-lesson-list { display: flex; flex-direction: column; gap: 4px; }
+.lp-lesson-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: var(--radius);
+  text-decoration: none;
+  color: var(--text-muted);
+  font-size: 13px;
+  transition: all var(--transition);
+  border: 1px solid transparent;
+}
+.lp-lesson-item:hover { background: var(--bg-hover); color: var(--text); }
+.lp-lesson-item.current { background: rgba(124,92,252,0.12); border-color: var(--accent); color: var(--text); }
+.lp-lesson-item.done { color: var(--accent2); }
+.lp-lesson-check {
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  background: var(--border);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 11px; font-weight: 700;
+  flex-shrink: 0;
+}
+.lp-lesson-item.done .lp-lesson-check { background: var(--accent2); color: #000; }
+.lp-lesson-item.current .lp-lesson-check { background: var(--accent); color: #fff; }
+.lp-lesson-name { flex: 1; line-height: 1.3; }
+@media (max-width: 768px) {
+  .lesson-player { grid-template-columns: 1fr; }
+  .lp-sidebar { position: static; max-height: none; border-left: none; border-top: 1px solid var(--border); }
+}
